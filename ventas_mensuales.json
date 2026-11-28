@@ -3624,6 +3624,22 @@
       "precio": "48,00€",
       "precio_num": 48.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "28/11/2026",
+      "artista": "Mark Rox",
+      "obra": "Mark Rox – Graffiti Monkey",
+      "precio": "9.000,00€",
+      "precio_num": 9000.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "28/11/2026",
+      "artista": "Street Cyber",
+      "obra": "Street Cyber – Bart Rat",
+      "precio": "60,00€",
+      "precio_num": 60.0,
+      "tipo": "vendida"
     }
   ]
 }
