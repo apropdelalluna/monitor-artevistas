@@ -7152,9 +7152,9 @@
     "ultima_actualizacion": "11/06/2026 18:15"
   },
   "Mark Rox": {
-    "total": 236050.0,
-    "obras_vendidas": 23,
-    "obras_con_precio": 23,
+    "total": 245050.0,
+    "obras_vendidas": 24,
+    "obras_con_precio": 24,
     "detalle": [
       {
         "titulo": "Mark Rox – ARTonaut #18",
@@ -7281,9 +7281,15 @@
         "precio_num": 2800.0,
         "url": "https://www.artevistas.eu/product/mark-rox-artonaut-true-style/",
         "fecha_deteccion": "24/11/2026"
+      },
+      {
+        "titulo": "Mark Rox – Graffiti Monkey",
+        "precio_num": 9000.0,
+        "url": "https://www.artevistas.eu/product/mark-rox-graffiti-monkey/",
+        "fecha_deteccion": "28/11/2026"
       }
     ],
-    "ultima_actualizacion": "24/11/2026 20:05"
+    "ultima_actualizacion": "28/11/2026 20:24"
   },
   "Martí Roca Balcells": {
     "total": 63950.0,
@@ -18988,9 +18994,9 @@
     "ultima_actualizacion": "19/06/2026 16:35"
   },
   "Street Cyber": {
-    "total": 1995.0,
-    "obras_vendidas": 16,
-    "obras_con_precio": 16,
+    "total": 2055.0,
+    "obras_vendidas": 17,
+    "obras_con_precio": 17,
     "detalle": [
       {
         "titulo": "Street Cyber – War",
@@ -19071,9 +19077,15 @@
         "titulo": "Street Cyber – Private",
         "precio_num": 25.0,
         "url": "https://www.artevistas.eu/product/street-cyber-private/"
+      },
+      {
+        "titulo": "Street Cyber – Bart Rat",
+        "precio_num": 60.0,
+        "url": "https://www.artevistas.eu/product/street-cyber-bart-rat/",
+        "fecha_deteccion": "28/11/2026"
       }
     ],
-    "ultima_actualizacion": "07/05/2026 07:07"
+    "ultima_actualizacion": "28/11/2026 20:24"
   },
   "Tempe Hernández": {
     "total": 7960.0,
