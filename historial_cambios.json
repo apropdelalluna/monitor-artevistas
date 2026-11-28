@@ -7527,5 +7527,23 @@
     "precio": "48,00€",
     "precio_num": 48.0,
     "url": "https://www.artevistas.eu/product/the-catman-curriculum-vitae-2/"
+  },
+  {
+    "fecha": "28/11/2026 20:24",
+    "artista": "Mark Rox",
+    "obra": "Mark Rox – Graffiti Monkey",
+    "tipo": "vendida",
+    "precio": "9.000,00€",
+    "precio_num": 9000.0,
+    "url": "https://www.artevistas.eu/product/mark-rox-graffiti-monkey/"
+  },
+  {
+    "fecha": "28/11/2026 20:24",
+    "artista": "Street Cyber",
+    "obra": "Street Cyber – Bart Rat",
+    "tipo": "vendida",
+    "precio": "60,00€",
+    "precio_num": 60.0,
+    "url": "https://www.artevistas.eu/product/street-cyber-bart-rat/"
   }
 ]
