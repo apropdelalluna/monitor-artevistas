@@ -7545,5 +7545,32 @@
     "precio": "60,00€",
     "precio_num": 60.0,
     "url": "https://www.artevistas.eu/product/street-cyber-bart-rat/"
+  },
+  {
+    "fecha": "29/11/2026 21:14",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Love",
+    "tipo": "nueva",
+    "precio": "200,00€",
+    "precio_num": 200.0,
+    "url": "https://www.artevistas.eu/product/me-lata-love-32/"
+  },
+  {
+    "fecha": "29/11/2026 21:14",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Be here now (C)",
+    "tipo": "nueva",
+    "precio": "250,00€",
+    "precio_num": 250.0,
+    "url": "https://www.artevistas.eu/product/me-lata-be-here-now-c-2/"
+  },
+  {
+    "fecha": "29/11/2026 21:14",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Mini lata turquesa (C)",
+    "tipo": "nueva",
+    "precio": "20,00€",
+    "precio_num": 20.0,
+    "url": "https://www.artevistas.eu/product/me-lata-mini-lata-turquesa-c/"
   }
 ]
