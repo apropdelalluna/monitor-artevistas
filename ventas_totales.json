@@ -4308,9 +4308,9 @@
     "ultima_actualizacion": "14/10/2026 11:55"
   },
   "Charlax": {
-    "total": 6730.0,
-    "obras_vendidas": 21,
-    "obras_con_precio": 21,
+    "total": 7206.0,
+    "obras_vendidas": 31,
+    "obras_con_precio": 31,
     "detalle": [
       {
         "titulo": "Charlax – La création",
@@ -4417,9 +4417,69 @@
         "precio_num": 250.0,
         "url": "https://www.artevistas.eu/product/charlax-lillusion/",
         "fecha_deteccion": "28/06/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 3 (framed)",
+        "precio_num": 120.0,
+        "url": "https://www.artevistas.eu/product/charlax-untitled-3-framed/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Macrocosme I",
+        "precio_num": 38.0,
+        "url": "https://www.artevistas.eu/product/macrocosme-1/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Macrocosme",
+        "precio_num": 38.0,
+        "url": "https://www.artevistas.eu/product/macrocosme/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 46",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-76/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 44",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-69/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 38",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-63/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 36",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-61/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 19",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-57/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 28",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-55/",
+        "fecha_deteccion": "02/12/2026"
+      },
+      {
+        "titulo": "Charlax – Untitled 1",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/untitled-1/",
+        "fecha_deteccion": "02/12/2026"
       }
     ],
-    "ultima_actualizacion": "28/06/2026 18:47"
+    "ultima_actualizacion": "02/12/2026 08:11"
   },
   "Corentin Huon de Penanster": {
     "total": 21740.0,
