@@ -7572,5 +7572,131 @@
     "precio": "20,00€",
     "precio_num": 20.0,
     "url": "https://www.artevistas.eu/product/me-lata-mini-lata-turquesa-c/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 3 (framed)",
+    "tipo": "vendida",
+    "precio": "120,00€",
+    "precio_num": 120.0,
+    "url": "https://www.artevistas.eu/product/charlax-untitled-3-framed/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Macrocosme I",
+    "tipo": "vendida",
+    "precio": "38,00€",
+    "precio_num": 38.0,
+    "url": "https://www.artevistas.eu/product/macrocosme-1/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Macrocosme",
+    "tipo": "vendida",
+    "precio": "38,00€",
+    "precio_num": 38.0,
+    "url": "https://www.artevistas.eu/product/macrocosme/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 46",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-76/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 44",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-69/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 38",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-63/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 36",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-61/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 19",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-57/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 28",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-55/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 1",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-1/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – L’illusion",
+    "tipo": "nueva",
+    "precio": "250,00€",
+    "precio_num": 250.0,
+    "url": "https://www.artevistas.eu/product/charlax-lillusion/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – La création",
+    "tipo": "nueva",
+    "precio": "250,00€",
+    "precio_num": 250.0,
+    "url": "https://www.artevistas.eu/product/charlax-la-creation/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 3",
+    "tipo": "nueva",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-32/"
+  },
+  {
+    "fecha": "02/12/2026 08:11",
+    "artista": "Charlax",
+    "obra": "Charlax – Untitled 39",
+    "tipo": "nueva",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/untitled-64/"
   }
 ]
