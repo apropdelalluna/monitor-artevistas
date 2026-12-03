@@ -7698,5 +7698,32 @@
     "precio": "40,00€",
     "precio_num": 40.0,
     "url": "https://www.artevistas.eu/product/untitled-64/"
+  },
+  {
+    "fecha": "03/12/2026 08:16",
+    "artista": "Charlax",
+    "obra": "Charlax",
+    "tipo": "artista_desaparecido",
+    "precio": "",
+    "precio_num": 0,
+    "url": ""
+  },
+  {
+    "fecha": "03/12/2026 08:16",
+    "artista": "ZZZ – Various Artists",
+    "obra": "Typon noir – Paulaulart – Dieu Tobé",
+    "tipo": "desaparecida",
+    "precio": "38,00€",
+    "precio_num": 38.0,
+    "url": "https://www.artevistas.eu/product/gutan-dieu-tobe/"
+  },
+  {
+    "fecha": "03/12/2026 08:16",
+    "artista": "ZZZ – Various Artists",
+    "obra": "Typon noir – Momos – Concombre des mers",
+    "tipo": "desaparecida",
+    "precio": "38,00€",
+    "precio_num": 38.0,
+    "url": "https://www.artevistas.eu/product/momos-comcombre-des-mers/"
   }
 ]
