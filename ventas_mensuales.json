@@ -3722,6 +3722,22 @@
       "precio": "40,00€",
       "precio_num": 40.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "03/12/2026",
+      "artista": "ZZZ – Various Artists",
+      "obra": "Typon noir – Paulaulart – Dieu Tobé",
+      "precio": "38,00€",
+      "precio_num": 38.0,
+      "tipo": "desaparecida"
+    },
+    {
+      "fecha": "03/12/2026",
+      "artista": "ZZZ – Various Artists",
+      "obra": "Typon noir – Momos – Concombre des mers",
+      "precio": "38,00€",
+      "precio_num": 38.0,
+      "tipo": "desaparecida"
     }
   ]
 }
