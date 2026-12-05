@@ -7725,5 +7725,50 @@
     "precio": "38,00€",
     "precio_num": 38.0,
     "url": "https://www.artevistas.eu/product/momos-comcombre-des-mers/"
+  },
+  {
+    "fecha": "05/12/2026 09:28",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Smiley XXL",
+    "tipo": "vendida",
+    "precio": "160,00€",
+    "precio_num": 160.0,
+    "url": "https://www.artevistas.eu/product/me-lata-smiley-xxl-11/"
+  },
+  {
+    "fecha": "05/12/2026 09:28",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Smile",
+    "tipo": "vendida",
+    "precio": "200,00€",
+    "precio_num": 200.0,
+    "url": "https://www.artevistas.eu/product/me-lata-smile-2/"
+  },
+  {
+    "fecha": "05/12/2026 09:28",
+    "artista": "Me Lata",
+    "obra": "Me Lata – You and me, one",
+    "tipo": "vendida",
+    "precio": "180,00€",
+    "precio_num": 180.0,
+    "url": "https://www.artevistas.eu/product/me-lata-you-and-me-one-11/"
+  },
+  {
+    "fecha": "05/12/2026 09:28",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Lifelover",
+    "tipo": "nueva",
+    "precio": "400,00€",
+    "precio_num": 400.0,
+    "url": "https://www.artevistas.eu/product/me-lata-lifelover/"
+  },
+  {
+    "fecha": "05/12/2026 09:28",
+    "artista": "Tim Marsh",
+    "obra": "Tim Marsh – Tiger spirit",
+    "tipo": "nueva",
+    "precio": "7.500,00€",
+    "precio_num": 7500.0,
+    "url": "https://www.artevistas.eu/product/tim-marsh-tiger-spirit/"
   }
 ]
