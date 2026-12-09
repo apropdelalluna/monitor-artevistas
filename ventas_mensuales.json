@@ -3762,6 +3762,14 @@
       "precio": "180,00€",
       "precio_num": 180.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "09/12/2026",
+      "artista": "Filthy Freak",
+      "obra": "Filthy Freak – porn.dot/her&him/3",
+      "precio": "80,00€",
+      "precio_num": 80.0,
+      "tipo": "vendida"
     }
   ]
 }
