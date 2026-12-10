@@ -7815,9 +7815,9 @@
     "ultima_actualizacion": "27/09/2026 16:54"
   },
   "Me Lata": {
-    "total": 302059.0,
-    "obras_vendidas": 1204,
-    "obras_con_precio": 1198,
+    "total": 302559.0,
+    "obras_vendidas": 1205,
+    "obras_con_precio": 1199,
     "detalle": [
       {
         "titulo": "Me Lata – Amour",
@@ -14509,9 +14509,15 @@
         "precio_num": 180.0,
         "url": "https://www.artevistas.eu/product/me-lata-you-and-me-one-11/",
         "fecha_deteccion": "05/12/2026"
+      },
+      {
+        "titulo": "Me Lata – In love with life",
+        "precio_num": 500.0,
+        "url": "https://www.artevistas.eu/product/me-lata-in-love-with-life-3/",
+        "fecha_deteccion": "10/12/2026"
       }
     ],
-    "ultima_actualizacion": "05/12/2026 09:28"
+    "ultima_actualizacion": "10/12/2026 19:15"
   },
   "Miquel Serratosa": {
     "total": 55950.0,
