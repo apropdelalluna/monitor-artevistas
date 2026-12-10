@@ -3770,6 +3770,14 @@
       "precio": "80,00€",
       "precio_num": 80.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "10/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – In love with life",
+      "precio": "500,00€",
+      "precio_num": 500.0,
+      "tipo": "vendida"
     }
   ]
 }
