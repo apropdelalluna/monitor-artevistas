@@ -3778,6 +3778,22 @@
       "precio": "500,00€",
       "precio_num": 500.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "11/12/2026",
+      "artista": "Filthy Freak",
+      "obra": "Filthy Freak – Calavera",
+      "precio": "850,00€",
+      "precio_num": 850.0,
+      "tipo": "desaparecida"
+    },
+    {
+      "fecha": "11/12/2026",
+      "artista": "White Rabbit",
+      "obra": "White Rabbit – The Liturgy of the Fake",
+      "precio": "3.800,00€",
+      "precio_num": 3800.0,
+      "tipo": "nueva_vendida"
     }
   ]
 }
