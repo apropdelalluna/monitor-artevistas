@@ -7995,5 +7995,32 @@
     "precio": "400,00€",
     "precio_num": 400.0,
     "url": "https://www.artevistas.eu/product/white-rabbit-the-bunny-pop-ads-%c2%b7-no-1/"
+  },
+  {
+    "fecha": "12/12/2026 19:40",
+    "artista": "Alberto Blanchart",
+    "obra": "Alberto Blanchart – Funko Vader",
+    "tipo": "vendida",
+    "precio": "850,00€",
+    "precio_num": 850.0,
+    "url": "https://www.artevistas.eu/product/alberto-blanchart-funko-vader-5/"
+  },
+  {
+    "fecha": "12/12/2026 19:40",
+    "artista": "The Catman",
+    "obra": "The Catman – Nobody in but you RESERVED",
+    "tipo": "vendida",
+    "precio": "98,00€",
+    "precio_num": 98.0,
+    "url": "https://www.artevistas.eu/product/the-catman-nobody-in-but-you/"
+  },
+  {
+    "fecha": "12/12/2026 19:40",
+    "artista": "The Catman",
+    "obra": "The Catman – Welcome RESERVED",
+    "tipo": "vendida",
+    "precio": "98,00€",
+    "precio_num": 98.0,
+    "url": "https://www.artevistas.eu/product/the-catman-welcome-2/"
   }
 ]
