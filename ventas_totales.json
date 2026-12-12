@@ -997,9 +997,9 @@
     "ultima_actualizacion": "23/09/2026 18:26"
   },
   "Alberto Blanchart": {
-    "total": 38370.0,
-    "obras_vendidas": 47,
-    "obras_con_precio": 47,
+    "total": 39220.0,
+    "obras_vendidas": 48,
+    "obras_con_precio": 48,
     "detalle": [
       {
         "titulo": "Alberto Blanchart – Squirtle",
@@ -1250,9 +1250,15 @@
         "precio_num": 550.0,
         "url": "https://www.artevistas.eu/product/alberto-blanchart-stop-wars/",
         "fecha_deteccion": "27/11/2026"
+      },
+      {
+        "titulo": "Alberto Blanchart – Funko Vader",
+        "precio_num": 850.0,
+        "url": "https://www.artevistas.eu/product/alberto-blanchart-funko-vader-5/",
+        "fecha_deteccion": "12/12/2026"
       }
     ],
-    "ultima_actualizacion": "27/11/2026 20:02"
+    "ultima_actualizacion": "12/12/2026 19:40"
   },
   "Álvaro Gómez-Pantoja": {
     "total": 21850.0,
@@ -19232,9 +19238,9 @@
     "ultima_actualizacion": "08/06/2026 11:49"
   },
   "The Catman": {
-    "total": 13950.0,
-    "obras_vendidas": 161,
-    "obras_con_precio": 161,
+    "total": 14146.0,
+    "obras_vendidas": 163,
+    "obras_con_precio": 163,
     "detalle": [
       {
         "titulo": "The Catman – Art Loves You",
@@ -20093,9 +20099,21 @@
         "precio_num": 48.0,
         "url": "https://www.artevistas.eu/product/the-catman-curriculum-vitae-2/",
         "fecha_deteccion": "27/11/2026"
+      },
+      {
+        "titulo": "The Catman – Nobody in but you RESERVED",
+        "precio_num": 98.0,
+        "url": "https://www.artevistas.eu/product/the-catman-nobody-in-but-you/",
+        "fecha_deteccion": "12/12/2026"
+      },
+      {
+        "titulo": "The Catman – Welcome RESERVED",
+        "precio_num": 98.0,
+        "url": "https://www.artevistas.eu/product/the-catman-welcome-2/",
+        "fecha_deteccion": "12/12/2026"
       }
     ],
-    "ultima_actualizacion": "27/11/2026 20:02"
+    "ultima_actualizacion": "12/12/2026 19:40"
   },
   "Tim Marsh": {
     "total": 52400.0,
