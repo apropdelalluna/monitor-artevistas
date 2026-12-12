@@ -3794,6 +3794,30 @@
       "precio": "3.800,00€",
       "precio_num": 3800.0,
       "tipo": "nueva_vendida"
+    },
+    {
+      "fecha": "12/12/2026",
+      "artista": "Alberto Blanchart",
+      "obra": "Alberto Blanchart – Funko Vader",
+      "precio": "850,00€",
+      "precio_num": 850.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "12/12/2026",
+      "artista": "The Catman",
+      "obra": "The Catman – Nobody in but you RESERVED",
+      "precio": "98,00€",
+      "precio_num": 98.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "12/12/2026",
+      "artista": "The Catman",
+      "obra": "The Catman – Welcome RESERVED",
+      "precio": "98,00€",
+      "precio_num": 98.0,
+      "tipo": "vendida"
     }
   ]
 }
