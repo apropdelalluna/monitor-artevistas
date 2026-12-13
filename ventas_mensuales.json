@@ -3818,6 +3818,14 @@
       "precio": "98,00€",
       "precio_num": 98.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "13/12/2026",
+      "artista": "White Rabbit",
+      "obra": "White Rabbit – Bunny look up",
+      "precio": "145,00€",
+      "precio_num": 145.0,
+      "tipo": "vendida"
     }
   ]
 }
