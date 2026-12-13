@@ -8022,5 +8022,14 @@
     "precio": "98,00€",
     "precio_num": 98.0,
     "url": "https://www.artevistas.eu/product/the-catman-welcome-2/"
+  },
+  {
+    "fecha": "13/12/2026 19:09",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – Bunny look up",
+    "tipo": "vendida",
+    "precio": "145,00€",
+    "precio_num": 145.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-bunny-look-up/"
   }
 ]
