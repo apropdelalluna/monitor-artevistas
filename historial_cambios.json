@@ -8031,5 +8031,14 @@
     "precio": "145,00€",
     "precio_num": 145.0,
     "url": "https://www.artevistas.eu/product/white-rabbit-bunny-look-up/"
+  },
+  {
+    "fecha": "15/12/2026 19:09",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – Swing Bunny Sauce (RESERVED)",
+    "tipo": "vendida",
+    "precio": "3.200,00€",
+    "precio_num": 3200.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-swing-bunny-sauce/"
   }
 ]
