@@ -3826,6 +3826,14 @@
       "precio": "145,00€",
       "precio_num": 145.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "15/12/2026",
+      "artista": "White Rabbit",
+      "obra": "White Rabbit – Swing Bunny Sauce (RESERVED)",
+      "precio": "3.200,00€",
+      "precio_num": 3200.0,
+      "tipo": "vendida"
     }
   ]
 }
