@@ -8049,5 +8049,59 @@
     "precio": "95,00€",
     "precio_num": 95.0,
     "url": "https://www.artevistas.eu/product/me-lata-love-33/"
+  },
+  {
+    "fecha": "17/12/2026 19:25",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Art (RESERVED)",
+    "tipo": "vendida",
+    "precio": "120,00€",
+    "precio_num": 120.0,
+    "url": "https://www.artevistas.eu/product/me-lata-art-3/"
+  },
+  {
+    "fecha": "17/12/2026 19:25",
+    "artista": "The Catman",
+    "obra": "The Catman – Nobody in but you",
+    "tipo": "nueva",
+    "precio": "98,00€",
+    "precio_num": 98.0,
+    "url": "https://www.artevistas.eu/product/the-catman-nobody-in-but-you/"
+  },
+  {
+    "fecha": "17/12/2026 19:25",
+    "artista": "The Catman",
+    "obra": "The Catman – Welcome",
+    "tipo": "nueva",
+    "precio": "98,00€",
+    "precio_num": 98.0,
+    "url": "https://www.artevistas.eu/product/the-catman-welcome-2/"
+  },
+  {
+    "fecha": "17/12/2026 19:25",
+    "artista": "The Catman",
+    "obra": "The Catman – Truth is over",
+    "tipo": "nueva",
+    "precio": "98,00€",
+    "precio_num": 98.0,
+    "url": "https://www.artevistas.eu/product/the-catman-truth-is-over/"
+  },
+  {
+    "fecha": "17/12/2026 19:25",
+    "artista": "The Catman",
+    "obra": "The Catman – Dreamer",
+    "tipo": "nueva",
+    "precio": "77,00€",
+    "precio_num": 77.0,
+    "url": "https://www.artevistas.eu/product/the-catman-dreamer-3/"
+  },
+  {
+    "fecha": "17/12/2026 19:25",
+    "artista": "The Catman",
+    "obra": "The Catman – Dreamer",
+    "tipo": "nueva",
+    "precio": "48,00€",
+    "precio_num": 48.0,
+    "url": "https://www.artevistas.eu/product/dreamer-2/"
   }
 ]
