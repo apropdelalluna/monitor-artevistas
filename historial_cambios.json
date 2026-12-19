@@ -8103,5 +8103,32 @@
     "precio": "48,00€",
     "precio_num": 48.0,
     "url": "https://www.artevistas.eu/product/dreamer-2/"
+  },
+  {
+    "fecha": "19/12/2026 19:35",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Love",
+    "tipo": "vendida",
+    "precio": "200,00€",
+    "precio_num": 200.0,
+    "url": "https://www.artevistas.eu/product/me-lata-love-32/"
+  },
+  {
+    "fecha": "19/12/2026 19:35",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – The Bunny Pop Ads · Nº 1",
+    "tipo": "vendida",
+    "precio": "400,00€",
+    "precio_num": 400.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-the-bunny-pop-ads-%c2%b7-no-1/"
+  },
+  {
+    "fecha": "19/12/2026 19:35",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – Santamuerte renaissance (RESERVED)",
+    "tipo": "vendida",
+    "precio": "145,00€",
+    "precio_num": 145.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-santamuerte-renaissance/"
   }
 ]
