@@ -8130,5 +8130,14 @@
     "precio": "145,00€",
     "precio_num": 145.0,
     "url": "https://www.artevistas.eu/product/white-rabbit-santamuerte-renaissance/"
+  },
+  {
+    "fecha": "20/12/2026 19:26",
+    "artista": "Neon Sandwich",
+    "obra": "Neon Sandwich – Bit of Gravity Baby Buddha pg 29",
+    "tipo": "vendida",
+    "precio": "130,00€",
+    "precio_num": 130.0,
+    "url": "https://www.artevistas.eu/product/neon-sandwich-bit-of-gravity-baby-buddha-pg-29/"
   }
 ]
