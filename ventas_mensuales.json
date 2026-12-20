@@ -3874,6 +3874,14 @@
       "precio": "145,00€",
       "precio_num": 145.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "20/12/2026",
+      "artista": "Neon Sandwich",
+      "obra": "Neon Sandwich – Bit of Gravity Baby Buddha pg 29",
+      "precio": "130,00€",
+      "precio_num": 130.0,
+      "tipo": "vendida"
     }
   ]
 }
