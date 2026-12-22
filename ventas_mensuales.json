@@ -3882,6 +3882,30 @@
       "precio": "130,00€",
       "precio_num": 130.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "22/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – Forever (RESERVED)",
+      "precio": "280,00€",
+      "precio_num": 280.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "22/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – Love is the drug",
+      "precio": "90,00€",
+      "precio_num": 90.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "22/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – Art of my life",
+      "precio": "90,00€",
+      "precio_num": 90.0,
+      "tipo": "vendida"
     }
   ]
 }
