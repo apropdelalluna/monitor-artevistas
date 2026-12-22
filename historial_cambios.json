@@ -8139,5 +8139,32 @@
     "precio": "130,00€",
     "precio_num": 130.0,
     "url": "https://www.artevistas.eu/product/neon-sandwich-bit-of-gravity-baby-buddha-pg-29/"
+  },
+  {
+    "fecha": "22/12/2026 19:23",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Forever (RESERVED)",
+    "tipo": "vendida",
+    "precio": "280,00€",
+    "precio_num": 280.0,
+    "url": "https://www.artevistas.eu/product/me-lata-forever-6/"
+  },
+  {
+    "fecha": "22/12/2026 19:23",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Love is the drug",
+    "tipo": "vendida",
+    "precio": "90,00€",
+    "precio_num": 90.0,
+    "url": "https://www.artevistas.eu/product/me-lata-love-is-the-drug-25/"
+  },
+  {
+    "fecha": "22/12/2026 19:23",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Art of my life",
+    "tipo": "vendida",
+    "precio": "90,00€",
+    "precio_num": 90.0,
+    "url": "https://www.artevistas.eu/product/me-lata-art-of-my-life-10/"
   }
 ]
