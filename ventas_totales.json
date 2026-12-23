@@ -7821,9 +7821,9 @@
     "ultima_actualizacion": "27/09/2026 16:54"
   },
   "Me Lata": {
-    "total": 303434.0,
-    "obras_vendidas": 1211,
-    "obras_con_precio": 1205,
+    "total": 303649.0,
+    "obras_vendidas": 1213,
+    "obras_con_precio": 1207,
     "detalle": [
       {
         "titulo": "Me Lata – Amour",
@@ -14557,9 +14557,21 @@
         "precio_num": 90.0,
         "url": "https://www.artevistas.eu/product/me-lata-art-of-my-life-10/",
         "fecha_deteccion": "22/12/2026"
+      },
+      {
+        "titulo": "Me Lata – Never give up",
+        "precio_num": 90.0,
+        "url": "https://www.artevistas.eu/product/me-lata-never-give-up-4/",
+        "fecha_deteccion": "23/12/2026"
+      },
+      {
+        "titulo": "Me Lata – Amor pequeño rosa (C)",
+        "precio_num": 125.0,
+        "url": "https://www.artevistas.eu/product/me-lata-amor-pequeno-rosa-c/",
+        "fecha_deteccion": "23/12/2026"
       }
     ],
-    "ultima_actualizacion": "22/12/2026 19:23"
+    "ultima_actualizacion": "23/12/2026 23:06"
   },
   "Miquel Serratosa": {
     "total": 55950.0,
@@ -17197,9 +17209,9 @@
     "ultima_actualizacion": "25/10/2026 19:45"
   },
   "Ramón Pons": {
-    "total": 13875.0,
-    "obras_vendidas": 86,
-    "obras_con_precio": 86,
+    "total": 13955.0,
+    "obras_vendidas": 87,
+    "obras_con_precio": 87,
     "detalle": [
       {
         "titulo": "Ramón Pons – Abrazo Rojo",
@@ -17640,9 +17652,15 @@
         "precio_num": 100.0,
         "url": "https://www.artevistas.eu/product/ramon-pons-gris-y-negro/",
         "fecha_deteccion": "29/10/2026"
+      },
+      {
+        "titulo": "Ramón Pons – Lector 1",
+        "precio_num": 80.0,
+        "url": "https://www.artevistas.eu/product/lector-1/",
+        "fecha_deteccion": "23/12/2026"
       }
     ],
-    "ultima_actualizacion": "29/10/2026 19:51"
+    "ultima_actualizacion": "23/12/2026 23:06"
   },
   "Reb.MWC": {
     "total": 410.0,
@@ -17735,9 +17753,9 @@
     "ultima_actualizacion": "06/11/2026 22:05"
   },
   "Rémi Boudeperche": {
-    "total": 960.0,
-    "obras_vendidas": 23,
-    "obras_con_precio": 23,
+    "total": 1040.0,
+    "obras_vendidas": 25,
+    "obras_con_precio": 25,
     "detalle": [
       {
         "titulo": "Rémi Boudeperche – A l’abandon",
@@ -17875,9 +17893,21 @@
         "precio_num": 40.0,
         "url": "https://www.artevistas.eu/product/remi-boudeperche-noche-en-barcelona-2/",
         "fecha_deteccion": "19/09/2026"
+      },
+      {
+        "titulo": "Rémi Boudeperche – Plaça Reial PRINT",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/remi-boudeperche-placa-reial-2/",
+        "fecha_deteccion": "23/12/2026"
+      },
+      {
+        "titulo": "Rémi Boudeperche – Mercado del Born PRINT",
+        "precio_num": 40.0,
+        "url": "https://www.artevistas.eu/product/remi-boudeperche-mercado-del-born/",
+        "fecha_deteccion": "23/12/2026"
       }
     ],
-    "ultima_actualizacion": "19/09/2026 14:57"
+    "ultima_actualizacion": "23/12/2026 23:06"
   },
   "Sandra Partera": {
     "total": 59948.0,
