@@ -8166,5 +8166,50 @@
     "precio": "90,00€",
     "precio_num": 90.0,
     "url": "https://www.artevistas.eu/product/me-lata-art-of-my-life-10/"
+  },
+  {
+    "fecha": "23/12/2026 23:06",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Never give up",
+    "tipo": "vendida",
+    "precio": "90,00€",
+    "precio_num": 90.0,
+    "url": "https://www.artevistas.eu/product/me-lata-never-give-up-4/"
+  },
+  {
+    "fecha": "23/12/2026 23:06",
+    "artista": "Me Lata",
+    "obra": "Me Lata – Amor pequeño rosa (C)",
+    "tipo": "nueva_vendida",
+    "precio": "125,00€",
+    "precio_num": 125.0,
+    "url": "https://www.artevistas.eu/product/me-lata-amor-pequeno-rosa-c/"
+  },
+  {
+    "fecha": "23/12/2026 23:06",
+    "artista": "Ramón Pons",
+    "obra": "Ramón Pons – Lector 1",
+    "tipo": "vendida",
+    "precio": "80,00€",
+    "precio_num": 80.0,
+    "url": "https://www.artevistas.eu/product/lector-1/"
+  },
+  {
+    "fecha": "23/12/2026 23:06",
+    "artista": "Rémi Boudeperche",
+    "obra": "Rémi Boudeperche – Plaça Reial PRINT",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/remi-boudeperche-placa-reial-2/"
+  },
+  {
+    "fecha": "23/12/2026 23:06",
+    "artista": "Rémi Boudeperche",
+    "obra": "Rémi Boudeperche – Mercado del Born PRINT",
+    "tipo": "vendida",
+    "precio": "40,00€",
+    "precio_num": 40.0,
+    "url": "https://www.artevistas.eu/product/remi-boudeperche-mercado-del-born/"
   }
 ]
