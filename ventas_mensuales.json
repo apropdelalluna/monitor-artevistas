@@ -3906,6 +3906,46 @@
       "precio": "90,00€",
       "precio_num": 90.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "23/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – Never give up",
+      "precio": "90,00€",
+      "precio_num": 90.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "23/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – Amor pequeño rosa (C)",
+      "precio": "125,00€",
+      "precio_num": 125.0,
+      "tipo": "nueva_vendida"
+    },
+    {
+      "fecha": "23/12/2026",
+      "artista": "Ramón Pons",
+      "obra": "Ramón Pons – Lector 1",
+      "precio": "80,00€",
+      "precio_num": 80.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "23/12/2026",
+      "artista": "Rémi Boudeperche",
+      "obra": "Rémi Boudeperche – Plaça Reial PRINT",
+      "precio": "40,00€",
+      "precio_num": 40.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "23/12/2026",
+      "artista": "Rémi Boudeperche",
+      "obra": "Rémi Boudeperche – Mercado del Born PRINT",
+      "precio": "40,00€",
+      "precio_num": 40.0,
+      "tipo": "vendida"
     }
   ]
 }
