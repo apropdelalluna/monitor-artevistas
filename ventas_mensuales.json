@@ -3946,6 +3946,30 @@
       "precio": "40,00€",
       "precio_num": 40.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "24/12/2026",
+      "artista": "BL2A",
+      "obra": "BL2A – Sonrisa forzada",
+      "precio": "250,00€",
+      "precio_num": 250.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "24/12/2026",
+      "artista": "Sater",
+      "obra": "Sater – Rusty subways – Dublín",
+      "precio": "50,00€",
+      "precio_num": 50.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "24/12/2026",
+      "artista": "White Rabbit",
+      "obra": "Bunny revolution – Gold renaissance",
+      "precio": "95,00€",
+      "precio_num": 95.0,
+      "tipo": "vendida"
     }
   ]
 }
