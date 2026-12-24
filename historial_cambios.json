@@ -8211,5 +8211,32 @@
     "precio": "40,00€",
     "precio_num": 40.0,
     "url": "https://www.artevistas.eu/product/remi-boudeperche-mercado-del-born/"
+  },
+  {
+    "fecha": "24/12/2026 19:28",
+    "artista": "BL2A",
+    "obra": "BL2A – Sonrisa forzada",
+    "tipo": "vendida",
+    "precio": "250,00€",
+    "precio_num": 250.0,
+    "url": "https://www.artevistas.eu/product/bl2a-sonrisa-forzada/"
+  },
+  {
+    "fecha": "24/12/2026 19:28",
+    "artista": "Sater",
+    "obra": "Sater – Rusty subways – Dublín",
+    "tipo": "vendida",
+    "precio": "50,00€",
+    "precio_num": 50.0,
+    "url": "https://www.artevistas.eu/product/sater-rusty-subways-dublin-3/"
+  },
+  {
+    "fecha": "24/12/2026 19:28",
+    "artista": "White Rabbit",
+    "obra": "Bunny revolution – Gold renaissance",
+    "tipo": "vendida",
+    "precio": "95,00€",
+    "precio_num": 95.0,
+    "url": "https://www.artevistas.eu/product/bunny-revolution-gold-renaissance/"
   }
 ]
