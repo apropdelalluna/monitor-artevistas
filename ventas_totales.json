@@ -22243,9 +22243,9 @@
     "ultima_actualizacion": "07/05/2026 07:24"
   },
   "ZZZ – Various Artists": {
-    "total": 59864.0,
-    "obras_vendidas": 43,
-    "obras_con_precio": 41,
+    "total": 64464.0,
+    "obras_vendidas": 44,
+    "obras_con_precio": 42,
     "detalle": [
       {
         "titulo": "Nolvenn Le Goff – Aile noire",
@@ -22471,9 +22471,15 @@
         "precio_num": 20.0,
         "url": "https://www.artevistas.eu/product/bran-solo-stolen-heart/",
         "fecha_deteccion": "11/09/2026"
+      },
+      {
+        "titulo": "Juan Manuel Pajares – Davinci",
+        "precio_num": 4600.0,
+        "url": "https://www.artevistas.eu/product/juan-manuel-pajares-davinci/",
+        "fecha_deteccion": "27/12/2026"
       }
     ],
-    "ultima_actualizacion": "11/09/2026 22:36"
+    "ultima_actualizacion": "27/12/2026 22:12"
   },
   "SM 172": {
     "total": 13700.0,
