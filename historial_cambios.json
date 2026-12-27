@@ -8238,5 +8238,14 @@
     "precio": "95,00€",
     "precio_num": 95.0,
     "url": "https://www.artevistas.eu/product/bunny-revolution-gold-renaissance/"
+  },
+  {
+    "fecha": "27/12/2026 22:12",
+    "artista": "ZZZ – Various Artists",
+    "obra": "Juan Manuel Pajares – Davinci",
+    "tipo": "vendida",
+    "precio": "4.600,00€",
+    "precio_num": 4600.0,
+    "url": "https://www.artevistas.eu/product/juan-manuel-pajares-davinci/"
   }
 ]
