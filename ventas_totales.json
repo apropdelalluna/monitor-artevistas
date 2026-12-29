@@ -1485,9 +1485,9 @@
     "ultima_actualizacion": "13/10/2026 19:27"
   },
   "Andrzej Farfulowski": {
-    "total": 91490.0,
-    "obras_vendidas": 71,
-    "obras_con_precio": 71,
+    "total": 92010.0,
+    "obras_vendidas": 72,
+    "obras_con_precio": 72,
     "detalle": [
       {
         "titulo": "Andrzej Farfulowski – Julia",
@@ -1852,9 +1852,15 @@
         "precio_num": 520.0,
         "url": "https://www.artevistas.eu/product/andrzej-farfulowski-2/",
         "fecha_deteccion": "03/09/2026"
+      },
+      {
+        "titulo": "Andrzej Farfulowski – 17 (RESERVED)",
+        "precio_num": 520.0,
+        "url": "https://www.artevistas.eu/product/andrzej-farfulowski-17/",
+        "fecha_deteccion": "29/12/2026"
       }
     ],
-    "ultima_actualizacion": "03/09/2026 21:40"
+    "ultima_actualizacion": "29/12/2026 19:46"
   },
   "António Azevedo": {
     "total": 14020.0,
@@ -4017,9 +4023,9 @@
     "ultima_actualizacion": "09/08/2026 19:12"
   },
   "Cesar Biojo": {
-    "total": 119979.0,
-    "obras_vendidas": 58,
-    "obras_con_precio": 58,
+    "total": 126779.0,
+    "obras_vendidas": 61,
+    "obras_con_precio": 61,
     "detalle": [
       {
         "titulo": "Cesar Biojo – Arnau 4",
@@ -4315,9 +4321,27 @@
         "precio_num": 4400.0,
         "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-vs-the-people-8/",
         "fecha_deteccion": "14/10/2026"
+      },
+      {
+        "titulo": "Cesar Biojo – Susanna 2.0 -8",
+        "precio_num": 3800.0,
+        "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-2-0-8/",
+        "fecha_deteccion": "29/12/2026"
+      },
+      {
+        "titulo": "Cesar Biojo – Susanna 2.0 -6",
+        "precio_num": 1500.0,
+        "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-2-0-6/",
+        "fecha_deteccion": "29/12/2026"
+      },
+      {
+        "titulo": "Cesar Biojo – Susanna 2.0 -2",
+        "precio_num": 1500.0,
+        "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-2-0-2/",
+        "fecha_deteccion": "29/12/2026"
       }
     ],
-    "ultima_actualizacion": "14/10/2026 11:55"
+    "ultima_actualizacion": "29/12/2026 19:46"
   },
   "Charlax": {
     "total": 7206.0,
@@ -19322,9 +19346,9 @@
     "ultima_actualizacion": "08/06/2026 11:49"
   },
   "The Catman": {
-    "total": 14146.0,
-    "obras_vendidas": 163,
-    "obras_con_precio": 163,
+    "total": 14194.0,
+    "obras_vendidas": 164,
+    "obras_con_precio": 164,
     "detalle": [
       {
         "titulo": "The Catman – Art Loves You",
@@ -20195,9 +20219,15 @@
         "precio_num": 98.0,
         "url": "https://www.artevistas.eu/product/the-catman-welcome-2/",
         "fecha_deteccion": "12/12/2026"
+      },
+      {
+        "titulo": "The Catman – My pocket is revolutionary",
+        "precio_num": 48.0,
+        "url": "https://www.artevistas.eu/product/the-catman-my-pocket-is-revolutionary-2/",
+        "fecha_deteccion": "29/12/2026"
       }
     ],
-    "ultima_actualizacion": "12/12/2026 19:40"
+    "ultima_actualizacion": "29/12/2026 19:46"
   },
   "Tim Marsh": {
     "total": 52400.0,
@@ -20370,9 +20400,9 @@
     "ultima_actualizacion": "11/06/2026 18:15"
   },
   "White Rabbit": {
-    "total": 101334.0,
-    "obras_vendidas": 169,
-    "obras_con_precio": 169,
+    "total": 101454.0,
+    "obras_vendidas": 171,
+    "obras_con_precio": 171,
     "detalle": [
       {
         "titulo": "White Rabbit – Zulu Fashion Week",
@@ -21255,9 +21285,21 @@
         "precio_num": 95.0,
         "url": "https://www.artevistas.eu/product/bunny-revolution-gold-renaissance/",
         "fecha_deteccion": "24/12/2026"
+      },
+      {
+        "titulo": "White Rabbit – Sound on Gold and Black Jungle",
+        "precio_num": 60.0,
+        "url": "https://www.artevistas.eu/product/white-rabbit-sound-on-gold-and-black-jungle/",
+        "fecha_deteccion": "29/12/2026"
+      },
+      {
+        "titulo": "White Rabbit – Zulu woman Black and Gold",
+        "precio_num": 60.0,
+        "url": "https://www.artevistas.eu/product/white-rabbit-zulu-woman-black-and-gold/",
+        "fecha_deteccion": "29/12/2026"
       }
     ],
-    "ultima_actualizacion": "24/12/2026 19:28"
+    "ultima_actualizacion": "29/12/2026 19:46"
   },
   "Xavi Mira": {
     "total": 137420.0,
