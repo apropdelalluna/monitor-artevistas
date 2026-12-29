@@ -8247,5 +8247,68 @@
     "precio": "4.600,00€",
     "precio_num": 4600.0,
     "url": "https://www.artevistas.eu/product/juan-manuel-pajares-davinci/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "Andrzej Farfulowski",
+    "obra": "Andrzej Farfulowski – 17 (RESERVED)",
+    "tipo": "vendida",
+    "precio": "520,00€",
+    "precio_num": 520.0,
+    "url": "https://www.artevistas.eu/product/andrzej-farfulowski-17/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "Cesar Biojo",
+    "obra": "Cesar Biojo – Susanna 2.0 -8",
+    "tipo": "vendida",
+    "precio": "3.800,00€",
+    "precio_num": 3800.0,
+    "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-2-0-8/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "Cesar Biojo",
+    "obra": "Cesar Biojo – Susanna 2.0 -6",
+    "tipo": "vendida",
+    "precio": "1.500,00€",
+    "precio_num": 1500.0,
+    "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-2-0-6/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "Cesar Biojo",
+    "obra": "Cesar Biojo – Susanna 2.0 -2",
+    "tipo": "vendida",
+    "precio": "1.500,00€",
+    "precio_num": 1500.0,
+    "url": "https://www.artevistas.eu/product/cesar-biojo-susanna-2-0-2/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "The Catman",
+    "obra": "The Catman – My pocket is revolutionary",
+    "tipo": "vendida",
+    "precio": "48,00€",
+    "precio_num": 48.0,
+    "url": "https://www.artevistas.eu/product/the-catman-my-pocket-is-revolutionary-2/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – Sound on Gold and Black Jungle",
+    "tipo": "vendida",
+    "precio": "60,00€",
+    "precio_num": 60.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-sound-on-gold-and-black-jungle/"
+  },
+  {
+    "fecha": "29/12/2026 19:46",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – Zulu woman Black and Gold",
+    "tipo": "vendida",
+    "precio": "60,00€",
+    "precio_num": 60.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-zulu-woman-black-and-gold/"
   }
 ]
