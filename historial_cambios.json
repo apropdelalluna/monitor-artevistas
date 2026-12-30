@@ -8310,5 +8310,86 @@
     "precio": "60,00€",
     "precio_num": 60.0,
     "url": "https://www.artevistas.eu/product/white-rabbit-zulu-woman-black-and-gold/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "The Catman",
+    "obra": "The Catman – Free",
+    "tipo": "vendida",
+    "precio": "48,00€",
+    "precio_num": 48.0,
+    "url": "https://www.artevistas.eu/product/the-catman-free/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "The Catman",
+    "obra": "The Catman – La fiesta",
+    "tipo": "vendida",
+    "precio": "48,00€",
+    "precio_num": 48.0,
+    "url": "https://www.artevistas.eu/product/the-catman-la-fiesta/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira\t– Eliya",
+    "tipo": "nueva",
+    "precio": "2.550,00€",
+    "precio_num": 2550.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-eliya/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira\t– Desvanecida",
+    "tipo": "nueva",
+    "precio": "2.750,00€",
+    "precio_num": 2750.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-desvanecida/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira – Júlia en Rojo",
+    "tipo": "nueva",
+    "precio": "2.550,00€",
+    "precio_num": 2550.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-julia-en-rojo/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira – Digital rain",
+    "tipo": "nueva",
+    "precio": "2.150,00€",
+    "precio_num": 2150.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-digital-rain/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira – Desierto rojo",
+    "tipo": "nueva",
+    "precio": "2.750,00€",
+    "precio_num": 2750.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-desierto-rojo/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira – Cebra",
+    "tipo": "nueva",
+    "precio": "2.650,00€",
+    "precio_num": 2650.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-cebra/"
+  },
+  {
+    "fecha": "30/12/2026 19:55",
+    "artista": "Marina Salazar (No Queda Tinte)",
+    "obra": "Marina Salazar – Cupid stupid bastard, aim well!",
+    "tipo": "vendida",
+    "precio": "650,00€",
+    "precio_num": 650.0,
+    "url": "https://www.artevistas.eu/product/marina-salazar-cupid-stupid-bastard-aim-well/"
   }
 ]
