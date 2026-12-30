@@ -4034,6 +4034,30 @@
       "precio": "60,00€",
       "precio_num": 60.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "30/12/2026",
+      "artista": "The Catman",
+      "obra": "The Catman – Free",
+      "precio": "48,00€",
+      "precio_num": 48.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "30/12/2026",
+      "artista": "The Catman",
+      "obra": "The Catman – La fiesta",
+      "precio": "48,00€",
+      "precio_num": 48.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "30/12/2026",
+      "artista": "Marina Salazar (No Queda Tinte)",
+      "obra": "Marina Salazar – Cupid stupid bastard, aim well!",
+      "precio": "650,00€",
+      "precio_num": 650.0,
+      "tipo": "vendida"
     }
   ]
 }
