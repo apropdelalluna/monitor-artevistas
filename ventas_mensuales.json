@@ -4058,6 +4058,22 @@
       "precio": "650,00€",
       "precio_num": 650.0,
       "tipo": "vendida"
+    },
+    {
+      "fecha": "31/12/2026",
+      "artista": "Me Lata",
+      "obra": "Me Lata – You are art",
+      "precio": "220,00€",
+      "precio_num": 220.0,
+      "tipo": "vendida"
+    },
+    {
+      "fecha": "31/12/2026",
+      "artista": "Rémi Boudeperche",
+      "obra": "Rémi Boudeperche – Ruelle, Barcelone PRINT",
+      "precio": "50,00€",
+      "precio_num": 50.0,
+      "tipo": "vendida"
     }
   ]
 }
