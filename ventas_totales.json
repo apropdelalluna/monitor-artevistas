@@ -7851,9 +7851,9 @@
     "ultima_actualizacion": "27/09/2026 16:54"
   },
   "Me Lata": {
-    "total": 303649.0,
-    "obras_vendidas": 1213,
-    "obras_con_precio": 1207,
+    "total": 303869.0,
+    "obras_vendidas": 1214,
+    "obras_con_precio": 1208,
     "detalle": [
       {
         "titulo": "Me Lata – Amour",
@@ -14599,9 +14599,15 @@
         "precio_num": 125.0,
         "url": "https://www.artevistas.eu/product/me-lata-amor-pequeno-rosa-c/",
         "fecha_deteccion": "23/12/2026"
+      },
+      {
+        "titulo": "Me Lata – You are art",
+        "precio_num": 220.0,
+        "url": "https://www.artevistas.eu/product/me-lata-you-are-art-16/",
+        "fecha_deteccion": "31/12/2026"
       }
     ],
-    "ultima_actualizacion": "23/12/2026 23:06"
+    "ultima_actualizacion": "31/12/2026 19:35"
   },
   "Miquel Serratosa": {
     "total": 55950.0,
@@ -17783,9 +17789,9 @@
     "ultima_actualizacion": "06/11/2026 22:05"
   },
   "Rémi Boudeperche": {
-    "total": 1040.0,
-    "obras_vendidas": 25,
-    "obras_con_precio": 25,
+    "total": 1090.0,
+    "obras_vendidas": 26,
+    "obras_con_precio": 26,
     "detalle": [
       {
         "titulo": "Rémi Boudeperche – A l’abandon",
@@ -17935,9 +17941,15 @@
         "precio_num": 40.0,
         "url": "https://www.artevistas.eu/product/remi-boudeperche-mercado-del-born/",
         "fecha_deteccion": "23/12/2026"
+      },
+      {
+        "titulo": "Rémi Boudeperche – Ruelle, Barcelone PRINT",
+        "precio_num": 50.0,
+        "url": "https://www.artevistas.eu/product/remi-boudeperche-ruelle-barcelone/",
+        "fecha_deteccion": "31/12/2026"
       }
     ],
-    "ultima_actualizacion": "23/12/2026 23:06"
+    "ultima_actualizacion": "31/12/2026 19:35"
   },
   "Sandra Partera": {
     "total": 59948.0,
