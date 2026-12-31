@@ -8391,5 +8391,59 @@
     "precio": "650,00€",
     "precio_num": 650.0,
     "url": "https://www.artevistas.eu/product/marina-salazar-cupid-stupid-bastard-aim-well/"
+  },
+  {
+    "fecha": "31/12/2026 19:35",
+    "artista": "Me Lata",
+    "obra": "Me Lata – You are art",
+    "tipo": "vendida",
+    "precio": "220,00€",
+    "precio_num": 220.0,
+    "url": "https://www.artevistas.eu/product/me-lata-you-are-art-16/"
+  },
+  {
+    "fecha": "31/12/2026 19:35",
+    "artista": "Rémi Boudeperche",
+    "obra": "Rémi Boudeperche – Ruelle, Barcelone PRINT",
+    "tipo": "vendida",
+    "precio": "50,00€",
+    "precio_num": 50.0,
+    "url": "https://www.artevistas.eu/product/remi-boudeperche-ruelle-barcelone/"
+  },
+  {
+    "fecha": "31/12/2026 19:35",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit  – Flying bunny",
+    "tipo": "nueva",
+    "precio": "60,00€",
+    "precio_num": 60.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-flying-bunny/"
+  },
+  {
+    "fecha": "31/12/2026 19:35",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit – Music",
+    "tipo": "nueva",
+    "precio": "60,00€",
+    "precio_num": 60.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-music/"
+  },
+  {
+    "fecha": "31/12/2026 19:35",
+    "artista": "White Rabbit",
+    "obra": "White Rabbit  – Zulu coper",
+    "tipo": "nueva",
+    "precio": "60,00€",
+    "precio_num": 60.0,
+    "url": "https://www.artevistas.eu/product/white-rabbit-zulu-coper/"
+  },
+  {
+    "fecha": "31/12/2026 19:35",
+    "artista": "Xavi Mira",
+    "obra": "Xavi Mira\t– El azar",
+    "tipo": "nueva",
+    "precio": "2.750,00€",
+    "precio_num": 2750.0,
+    "url": "https://www.artevistas.eu/product/xavi-mira-el-azar/"
   }
 ]
